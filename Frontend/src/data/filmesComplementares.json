@@ -1,0 +1,37 @@
+[
+  {
+    "nome": "Interestelar",
+    "imagem": "https://image.tmdb.org/t/p/w500/nCbkOyOMTEwlEV0LtCOvCnwEONA.jpg",
+    "duração": "2,8 horas",
+    "ano de lançamento": "2014",
+    "nota": "5"
+  },
+  {
+    "nome": "Matrix",
+    "imagem": "https://image.tmdb.org/t/p/w500/lDqMDI3xpbB9UQRyeXfei0MXhqb.jpg",
+    "duração": "2,3 horas",
+    "ano de lançamento": "1999",
+    "nota": "5"
+  },
+  {
+    "nome": "O Poderoso Chefão",
+    "imagem": "https://image.tmdb.org/t/p/w500/oJagOzBu9Rdd9BrciseCm3U3MCU.jpg",
+    "duração": "2,9 horas",
+    "ano de lançamento": "1972",
+    "nota": "5"
+  },
+  {
+    "nome": "Parasita",
+    "imagem": "https://image.tmdb.org/t/p/w500/igw938inb6Fy0YVcwIyxQ7Lu5FO.jpg",
+    "duração": "2,2 horas",
+    "ano de lançamento": "2019",
+    "nota": "4"
+  },
+  {
+    "nome": "Gladiador",
+    "imagem": "https://image.tmdb.org/t/p/w500/ty8TGRuvJLPUmAR1H1nRIsgwvim.jpg",
+    "duração": "2,6 horas",
+    "ano de lançamento": "2000",
+    "nota": "4"
+  }
+]
