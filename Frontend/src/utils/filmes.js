@@ -48,7 +48,7 @@ export function normalizarFilme(filmeBruto, indice = 0) {
     vemDaApi,
     nome,
     imagem: filmeBruto.imagem ?? '',
-    duracao: filmeBruto['duração'] ?? filmeBruto.duracao ?? detalhes.duracao ?? '',
+    duracao: filmeBruto['duração'] || filmeBruto.duracao || detalhes.duracao || '',
     anoLancamento: String(filmeBruto['ano de lançamento'] ?? filmeBruto.ano_lancamento ?? ''),
     nota: converterNota(filmeBruto.nota ?? detalhes.nota),
     genero: filmeBruto.genero || detalhes.genero || 'Variados',
